@@ -7,7 +7,7 @@ class Skarn < Formula
   on_macos do
     on_arm do
       url "https://github.com/skarn-security/skarn-dist/releases/download/v1.0.1/skarn-aarch64-macos.tar.gz"
-      sha256 "6638994386f2b60d494f663f44866ace185b4eb1c2d337aa4faadd2f93c1fb58"
+      sha256 "b66682f5ef831a28ef2876f59e8b08580ee488cc2897270fae25f400bd821260"
     end
     on_intel do
       url "https://github.com/skarn-security/skarn-dist/releases/download/v1.0.1/skarn-x86_64-macos.tar.gz"
