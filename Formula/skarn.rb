@@ -1,28 +1,28 @@
 class Skarn < Formula
   desc "AI session security scanner with built-in session search"
   homepage "https://getskarn.com"
-  version "1.0.1"
+  version "1.1.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/skarn-security/skarn-dist/releases/download/v1.0.1/skarn-aarch64-macos.tar.gz"
-      sha256 "b66682f5ef831a28ef2876f59e8b08580ee488cc2897270fae25f400bd821260"
+      url "https://github.com/skarn-security/skarn-dist/releases/download/v1.1.0/skarn-aarch64-macos.tar.gz"
+      sha256 "96854f449fe9da66c23a5dd30a3a2ec07bca5012d364776dbe7be8935479ece9"
     end
     on_intel do
-      url "https://github.com/skarn-security/skarn-dist/releases/download/v1.0.1/skarn-x86_64-macos.tar.gz"
-      sha256 "7c4d088913d8fd935afe6afe3547e8a088220f5b0d772439ef11a10d027833ae"
+      url "https://github.com/skarn-security/skarn-dist/releases/download/v1.1.0/skarn-x86_64-macos.tar.gz"
+      sha256 "e9f8d5236411a21d9279ee1b5e303064d40c3cfde49b744a9918dc2555125823"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/skarn-security/skarn-dist/releases/download/v1.0.1/skarn-aarch64-linux.tar.gz"
-      sha256 "350f28ea5c103b0f930fed0b52843a56c0c6846e4e4e5a6c5b39409269a2f1a5"
+      url "https://github.com/skarn-security/skarn-dist/releases/download/v1.1.0/skarn-aarch64-linux.tar.gz"
+      sha256 "08e0f384e0d4d3e948922adcaf7ac5a1c990e6f63cf8731d53137cca521d7eac"
     end
     on_intel do
-      url "https://github.com/skarn-security/skarn-dist/releases/download/v1.0.1/skarn-x86_64-linux.tar.gz"
-      sha256 "6d58c36147a2ecff895c8c5d732aa4a35d0ae987729b6139e304edb2e4530fdb"
+      url "https://github.com/skarn-security/skarn-dist/releases/download/v1.1.0/skarn-x86_64-linux.tar.gz"
+      sha256 "21844e77a719607301d4619fab22c490bef5612361bfdeea7bbcc561109c8b7f"
     end
   end
 
